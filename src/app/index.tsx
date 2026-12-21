@@ -3,6 +3,7 @@ export default function Index() {
   return (
     <View>
       <Text>Hello tammy here</Text>
+        <Text> this is for an update</Text>
     </View>
   );
 }
