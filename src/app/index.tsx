@@ -3,7 +3,7 @@ export default function Index() {
   return (
     <View>
       <Text>Hello tammy here</Text>
-        <Text> this is for reqct native</Text>
+        <Text> Day 1 of daily uploads for github</Text>
     </View>
   );
 }
