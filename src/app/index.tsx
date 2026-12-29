@@ -3,7 +3,7 @@ export default function Index() {
   return (
     <View>
       <Text>Hello tammy here</Text>
-        <Text> Day 4 of daily uploads for github</Text>
+        <Text> Day 5 of daily uploads for github</Text>
     </View>
   );
 }
